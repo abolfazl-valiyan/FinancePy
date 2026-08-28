@@ -2,6 +2,7 @@
 .venv/
 __pycache__/
 instance/
+.idea/
 *.db
 *.sqlite3
 *.log
