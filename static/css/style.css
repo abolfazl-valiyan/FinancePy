@@ -1,0 +1,79 @@
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f9;
+        }
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 1rem 0;
+            text-align: center;
+        }
+        .container {
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 1200px;
+            background: #fff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+        }
+        h2 {
+            color: #333;
+        }
+        .charts, .summary {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: space-between;
+        }
+        .chart, .summary-card {
+            flex: 1 1 calc(48% - 20px);
+            max-width: calc(48% - 20px);
+            min-width: 300px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            background-color: #333;
+            color: white;
+            margin-top: 20px;
+        }
+        /* استایل عمومی برای لینک‌ها */
+        .analiz{
+            margin: 0 auto;
+        }
+        a {
+            color: #4CAF50; /* رنگ متن لینک */
+            text-decoration: none; /* حذف خط زیر لینک */
+            font-weight: bold; /* ضخیم کردن متن */
+            transition: color 0.3s ease; /* اضافه کردن انیمیشن تغییر رنگ */
+        }
+
+        /* استایل برای لینک وقتی کاربر روی آن قرار می‌گیرد */
+        a:hover {
+            color: #3E8E41; /* تغییر رنگ در حالت هاور */
+            text-decoration: underline; /* اضافه کردن خط زیر لینک */
+        }
+
+        /* استایل برای لینک‌های بازدیدشده */
+        a:visited {
+            color: #9C27B0; /* رنگ لینک‌های بازدیدشده */
+        }
+
+        /* استایل برای لینک‌های فعال (در حال کلیک کردن) */
+        a:active {
+            color: #F44336; /* رنگ لینک هنگام کلیک */
+        }

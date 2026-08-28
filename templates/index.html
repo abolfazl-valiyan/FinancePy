@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinancePy Dashboard</title>
+    <link rel="stylesheet" href="{{url_for('static', filename='css/style.css')}}">
+</head>
+<body>
+    <header>
+        <h1>FinancePy Dashboard</h1>
+    </header>
+    <div class="container">
+        <!-- Summary Section -->
+        <section class="summary">
+            <div class="summary-card">
+                <h2>Category Expenses</h2>
+                <ul>
+                    {% for category, amount in category_expenses.items() %}
+                        <li>{{ category }}: {{ amount }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </section>
+
+        <!-- Charts Section -->
+        <section class="charts">
+            <div class="chart">
+                <h2>Income & Expense Histogram</h2>
+                <img src="{{ histogram_url }}" alt="Histogram">
+            </div>
+            <div class="chart">
+                <h2>Category Expense Bar Chart</h2>
+                <img src="{{ bar_url }}" alt="Bar Chart">
+            </div>
+            <div class="chart">
+                <h2>Income vs Expense Line Chart</h2>
+                <img src="{{ line_url }}" alt="Line Chart">
+            </div>
+            <div class="chart">
+                <h2>Income vs Expense Pie Chart</h2>
+                <img src="{{ pie_url }}" alt="Pie Chart">
+            </div>
+            <div class="analiz">
+                <a href="{{  url_for('analysis')  }}">see-analysis</a>
+            </div>
+        </section>
+    </div>
+    <footer>
+        <p>© 2025 FinancePy</p>
+    </footer>
+</body>
+</html>

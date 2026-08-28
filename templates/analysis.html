@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Financial Analysis</title>
+</head>
+<body>
+    <h1>Financial Analysis</h1>
+
+    <h2>Category Expenses</h2>
+    <ul>
+        {% for category, amount in category_expenses.items() %}
+            <li>{{ category }}: {{ amount }}</li>
+        {% endfor %}
+    </ul>
+
+    <h2>Forecasted Income, Expense and Savings</h2>
+    <p>Forecasted Income: {{ forecasted_income }}</p>
+    <p>Forecasted Expense: {{ forecasted_expense }}</p>
+    <p>Forecasted Savings: {{ forecasted_savings }}</p>
+    <p>Total ROI: ${{ total_investment }}</p>
+</body>
+</html>
